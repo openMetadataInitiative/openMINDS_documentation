@@ -4,7 +4,8 @@ Terminology guidelines
 
 Instance libraries for terminologies follow schemas from the openMINDS controlledTerms module, which share a common conceptual structure.
 
-To ensure consistent naming, definitions, and cross-references, the following additional guidelines apply across all terminology instance libraries.
+To ensure consistency across terminology instance libraries, the following additional guidelines apply. 
+Individual terminologies may be subject to further specifications or exceptions.
 
 Expected fields
 ===============
@@ -26,17 +27,22 @@ Definition
 
 - Use a single-sentence structure: ``"A/An [superordinate class] [connector] [distinguishing characteristic(s) and/or function]."``.
 - Aim for ≤ 20 words where possible.
+- Do not restate the name of the term.
 - Avoid circular definitions.
 - Ensure the definition differentiates the term from others within the same class.
+- Include only essential characteristics.
+- Avoid characteristics that are not universally applicable. If essential, explicitly qualify them (e.g., using "typically").
 - Avoid examples unless explicitly agreed.
+- Cite external sources when quoting or adapting definitions.
 
 Description
 -----------
 
 - Provide a standalone summary complementing the definition.
 - Do not repeat the definition.
-- Aim for < 300 words.
-- External definitions may be included with citation where appropriate.
+- Aim for at least 3 sentences and fewer than 300 words, where possible.
+- Include examples where helpful.
+- Cite external sources when quoting or adapting content.
 
 Synonyms
 --------
