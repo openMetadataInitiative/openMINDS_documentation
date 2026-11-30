@@ -17153,6 +17153,8 @@ Redirect 301 "/instances/technique/transcardialPerfusionFixationTechnique" "http
 Redirect 301 "/instances/technique/transcardialPerfusionTechnique" "https://openminds.docs.om-i.org/en/v3.0/instance_libraries/terminologies/technique.html#transcardialperfusiontechnique"
 Redirect 301 "/instances/technique/transmissionElectronMicroscopy" "https://openminds.docs.om-i.org/en/v3.0/instance_libraries/terminologies/technique.html#transmissionelectronmicroscopy"
 Redirect 301 "/instances/technique/twoPhotonFluorescenceMicroscopy" "https://openminds.docs.om-i.org/en/v3.0/instance_libraries/terminologies/technique.html#twophotonfluorescencemicroscopy"
+Redirect 301 "/instances/technique/twoPhotonImaging" "https://openminds.docs.om-i.org/en/v3.0/instance_libraries/terminologies/technique.html#twophotonimaging"
+Redirect 301 "/instances/technique/twoPhotonMicroscopy" "https://openminds.docs.om-i.org/en/v3.0/instance_libraries/terminologies/technique.html#twophotonmicroscopy"
 Redirect 301 "/instances/technique/ultraHighFieldFunctionalMagneticResonanceImaging" "https://openminds.docs.om-i.org/en/v3.0/instance_libraries/terminologies/technique.html#ultrahighfieldfunctionalmagneticresonanceimaging"
 Redirect 301 "/instances/technique/ultraHighFieldMagneticResonanceImaging" "https://openminds.docs.om-i.org/en/v3.0/instance_libraries/terminologies/technique.html#ultrahighfieldmagneticresonanceimaging"
 Redirect 301 "/instances/technique/ultraHighFieldMagneticResonanceSpectroscopy" "https://openminds.docs.om-i.org/en/v3.0/instance_libraries/terminologies/technique.html#ultrahighfieldmagneticresonancespectroscopy"
