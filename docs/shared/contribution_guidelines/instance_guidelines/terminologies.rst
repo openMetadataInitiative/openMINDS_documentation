@@ -24,7 +24,7 @@ Name and identifier
 Definition
 ----------
 
-- Use a single-sentence structure: ``"[Term] is a [class] [qualifier] [characteristic/function]"``.
+- Use a single-sentence structure: ``"A/An [superordinate class] [connector] [distinguishing characteristic(s) and/or function]."``.
 - Aim for ≤ 20 words where possible.
 - Avoid circular definitions.
 - Ensure the definition differentiates the term from others within the same class.
