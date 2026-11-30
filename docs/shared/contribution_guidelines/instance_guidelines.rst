@@ -67,10 +67,11 @@ Type-specific conventions
 The following sections define additional conventions for specific categories of instance libraries.
 
 .. toctree::
-   contribution_guidelines/instance_guidelines/terminologies
-   contribution_guidelines/instance_guidelines/content_types
-   contribution_guidelines/instance_guidelines/licenses
-   contribution_guidelines/instance_guidelines/atlases
+
+   instance_guidelines/terminologies
+   instance_guidelines/content_types
+   instance_guidelines/licenses
+   instance_guidelines/atlases
 
 .. _instance libraries: https://openminds.docs.om-i.org/en/latest/instance_libraries.html
 .. _issue tracker: https://github.com/openMetadataInitiative/openMINDS_instances/issues
