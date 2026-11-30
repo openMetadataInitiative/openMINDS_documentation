@@ -56,10 +56,10 @@ The namespace prefix depends on the openMINDS version taking the following form 
 
 The human-readable label is derived from a type-specific source value (e.g., name, abbreviation, or other identifying field) according to the following rules:
 
-- remove spaces by applying lowerCamelCase  
-- replace ``/`` with ``_``  
-- preserve capitalization for proper names and abbreviations  
-- retain unreserved characters: letters (A–Z, a–z), digits (0–9), and the characters ``-``, ``_``, ``.``, ``~``  
+- Remove spaces by applying lowerCamelCase.  
+- Replace ``/`` with ``_``.  
+- Preserve capitalization for proper names and abbreviations.  
+- Retain unreserved characters: letters (A–Z, a–z), digits (0–9), and the characters ``-``, ``_``, ``.``, ``~``.  
 
 Type-specific conventions
 #########################
